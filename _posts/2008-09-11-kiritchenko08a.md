@@ -25,6 +25,7 @@ lastpage: 134
 page: 122-134
 order: 122
 cycles: false
+bibtex_author: Kiritchenko, Svetlana and Jiline, Mikhail
 author:
 - given: Svetlana
   family: Kiritchenko
