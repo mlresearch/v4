@@ -14,6 +14,7 @@ abstract: 'Sponsored search is a new application domain for the feature selectio
   the most profitable keywords, but also discovers more specific combinations  of
   keywords and other relevant words.'
 pdf: http://proceedings.mlr.press/v4/kiritchenko08a/kiritchenko08a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: kiritchenko08a
